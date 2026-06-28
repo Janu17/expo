@@ -82,7 +82,7 @@
     "test-suite": "*"
   },
   "devDependencies": {
-    "@babel/core": "^7.20.0",
+    "@babel/core": "^7.29.6",
     "@types/react": "~19.2.0",
     "babel-preset-expo": "~54.0.1",
     "expo-module-scripts": "^5.0.7",

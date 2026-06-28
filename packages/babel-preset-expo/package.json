@@ -78,7 +78,7 @@
     "resolve-from": "^5.0.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.26.0",
+    "@babel/core": "^7.29.6",
     "@types/babel__core": "^7.20.5",
     "@expo/metro": "~54.2.0",
     "expo-module-scripts": "^5.0.7",
